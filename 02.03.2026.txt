@@ -1,0 +1,36 @@
+02.03.2026
+
+Bootstrap - responsive form
+          - front end framework
+
+getbootstrap.com or CDN(Content Delivery Network)
+use link tag, script tag and copy it from bootstrap website
+<meta UTF-8> utf - unique code character
+<meta = "viewport">
+
+12 columns of grid
+-rows
+-col
+-col-md (md - medium screen size)
+-col-lg (lg - large screen size)
+-col-xl (xl - extra large size)
+
+
+<!DOCTYPE html>
+<html lang="en>
+<meta name="viewport content="width=device-width;intial-scale=1.0)
+title<Bootstraao Grid Example</title>
+
+<!-- Bootstrap 5 CSS --->
+<link href = 
+
+
+<body>
+<div class = "container-fluid">
+
+<!--Header -->
+<div class = "row">
+<div class="col-12 box header">
+HEADER
+</div>
+</div>
